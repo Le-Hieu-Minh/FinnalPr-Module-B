@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi" style="">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Chỉnh sửa giao dịch - GrowthPath</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#f8f9fa",
+            "on-secondary": "#ffffff",
+            "background": "#f8f9fa",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#caead6",
+            "outline-variant": "#bccbb9",
+            "surface-dim": "#d9dadb",
+            "primary": "#006e2f",
+            "on-primary-fixed-variant": "#005321",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#314d3e",
+            "surface-tint": "#006e2f",
+            "tertiary-fixed": "#b0f0d6",
+            "outline": "#6d7b6c",
+            "secondary-fixed": "#caead6",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-background": "#191c1d",
+            "inverse-on-surface": "#f0f1f2",
+            "tertiary": "#2b6954",
+            "tertiary-container": "#7ab8a0",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#e1e3e4",
+            "secondary": "#486554",
+            "on-surface-variant": "#3d4a3d",
+            "surface-container-low": "#f3f4f5",
+            "error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#95d3ba",
+            "on-secondary-fixed": "#042014",
+            "on-secondary-container": "#4e6b5a",
+            "primary-fixed": "#6bff8f",
+            "on-tertiary-fixed": "#002117",
+            "on-primary-fixed": "#002109",
+            "inverse-primary": "#4ae176",
+            "primary-fixed-dim": "#4ae176",
+            "surface-container": "#edeeef",
+            "surface": "#f8f9fa",
+            "on-primary-container": "#004b1e",
+            "on-tertiary-container": "#004937",
+            "on-surface": "#191c1d",
+            "surface-variant": "#e1e3e4",
+            "inverse-surface": "#2e3132",
+            "primary-container": "#22c55e",
+            "secondary-fixed-dim": "#afceba",
+            "on-tertiary-fixed-variant": "#0b513d",
+            "surface-container-high": "#e7e8e9",
+            "error": "#ba1a1a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "xl": "32px",
+            "lg": "24px",
+            "base": "8px",
+            "sm": "12px",
+            "margin-desktop": "48px",
+            "xs": "4px",
+            "margin-mobile": "16px",
+            "md": "16px",
+            "gutter": "16px"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Inter"],
+            "label-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "body-sm": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+
+    .form-shadow {
+      box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #22c55e !important;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.1) !important;
+    }
+  </style>
+</head>
+
+<body class="bg-surface-bright text-on-surface font-body-md min-h-screen flex flex-col">
+  <!-- TopNavBar - Referenced from Shared Components -->
+  <header class="w-full top-0 sticky z-50 bg-surface dark:bg-inverse-surface shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+    <nav class="flex justify-between items-center px-margin-desktop py-base max-w-7xl mx-auto">
+      <div class="flex items-center gap-xl">
+        <span
+          class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary tracking-tight">GrowthPath</span>
+        <div class="hidden md:flex items-center gap-lg">
+          <a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors py-2"
+            href="#">Home</a>
+
+          <a class="font-body-md text-body-md text-primary dark:text-inverse-primary font-bold border-b-2 border-primary py-2"
+            href="#">Transactions</a>
+          <a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors py-2"
+            href="#">Categories</a>
+        </div>
+      </div>
+      <div class="flex items-center gap-md">
+        <div
+          class="hidden lg:flex items-center bg-surface-container-low dark:bg-surface-container px-sm py-xs rounded-full border border-outline-variant">
+          <span class="material-symbols-outlined text-on-surface-variant pr-xs">search</span>
+          <input class="bg-transparent border-none focus:ring-0 text-body-sm w-48" placeholder="Search..."
+            type="text" />
+        </div>
+        <button
+          class="p-base rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container transition-all active:scale-95 duration-200">
+          <span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+        </button>
+        <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+          <img alt="User Profile" class="w-full h-full object-cover"
+            data-alt="A professional headshot of a young entrepreneur with a friendly smile, set against a clean, blurred office background. The lighting is soft and natural, emphasizing a bright and trustworthy appearance. The image reflects a high-end corporate minimalist aesthetic with a focus on professional clarity and modern design."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjlBChsBIS3pWoEdKeGO54Iv9lGkOYeEkIhyfC1UfEN5Y0WvjxEMM8VmaQM6iF6mhDqCYtPju-Io8oDeThOGkPqlzj7bVOo_QwUWJ-oxtDZkxnpEEvBS5CjwC7aLudtUNs77hOWwPvXaGr7QleoXFfPApEtQL8DKKyPRhc063QHcWoYr-gXfMVqX4-xHrI62bd6JUCBcEcr4GwKsP50PulCtiktTzm6Qtoo7nDgf0ao9IDmZmO3X7OJ9jqTG6GUpkegeUOZxfxwWGP" />
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Main Content: Edit Transaction Card -->
+  <main class="flex-grow flex items-center justify-center py-xl px-margin-mobile">
+    <div
+      class="w-full max-w-lg bg-surface-container-lowest rounded-xl p-lg form-shadow border border-surface-container">
+      <!-- Header -->
+      <div class="flex items-center justify-between mb-xl">
+        <div class="flex items-center gap-sm">
+          <h1 id="pageTitle" class="font-headline-sm text-headline-sm">Thêm giao dịch mới</h1>
+        </div>
+      </div>
+      <!-- Form -->
+      <form id="formTransaction" class="space-y-lg">
+        <!-- Transaction Type Toggle -->
+        <div class="flex p-xs bg-surface-container rounded-lg">
+          <button id="typeExpense"
+            class="flex-1 py-base px-lg rounded-md font-label-md text-label-md bg-primary-container text-on-primary-container shadow-sm transition-all"
+            type="button">Chi phí</button>
+          <button id="typeIncome"
+            class="flex-1 py-base px-lg rounded-md font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant transition-all"
+            type="button">Thu nhập</button>
+        </div>
+        <!-- Amount Field -->
+        <div class="space-y-xs">
+          <label class="font-label-sm text-label-sm text-on-surface-variant">Số tiền (VND)</label>
+          <div class="relative">
+            <input id="transactionAmount"
+              class="w-full py-md px-lg bg-surface-container-low border border-outline-variant rounded-lg font-headline-md text-headline-md text-primary text-right pr-16"
+              type="text" value="0">
+            <span class="absolute right-lg top-1/2 -translate-y-1/2 font-label-md text-on-surface-variant">VND</span>
+          </div>
+        </div>
+        <!-- Category Dropdown -->
+        <div class="space-y-xs">
+          <label class="font-label-sm text-label-sm text-on-surface-variant">Hạng mục</label>
+          <div class="relative group">
+            <button type="button"
+              class="w-full flex items-center justify-between py-md pl-md pr-lg bg-surface-container-low border border-outline-variant rounded-lg font-body-md text-on-surface hover:border-primary transition-all">
+              <div class="flex items-center gap-md">
+                <div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-on-secondary-container text-[18px]">category</span>
+                </div>
+                <span id="categoryLabel" class="text-on-surface-variant">Chọn hạng mục</span>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+            </button>
+            <select id="categorySelect" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+              <option value="" disabled="" selected="">Chọn hạng mục</option>
+              <option value="dining">Ăn uống</option>
+              <option value="shopping">Mua sắm</option>
+              <option value="transport">Di chuyển</option>
+              <option value="home">Nhà cửa</option>
+              <option value="entertainment">Giải trí</option>
+            </select>
+          </div>
+        </div>
+
+
+
+        <!-- Note / Description -->
+        <div class="space-y-xs">
+          <label class="font-label-sm text-label-sm text-on-surface-variant">Ghi chú</label>
+          <div class="relative">
+            <span class="material-symbols-outlined absolute left-md top-4 text-on-surface-variant">notes</span>
+            <textarea id="transactionTitle"
+              class="w-full py-md pl-12 pr-lg bg-surface-container-low border border-outline-variant rounded-lg font-body-md resize-none"
+              placeholder="Thêm mô tả cho giao dịch này..." rows="3"></textarea>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="pt-lg flex flex-col gap-sm">
+          <button id="btnSubmit"
+            class="w-full py-md bg-primary hover:bg-on-primary-fixed-variant text-on-primary rounded-lg font-label-md text-label-md transition-all transform hover:-translate-y-px active:scale-95"
+            type="submit">Thêm giao dịch</button>
+          <button id="btnBack"
+            class="w-full py-md border border-outline text-on-surface-variant hover:bg-surface-variant rounded-lg font-label-md text-label-md transition-all"
+            type="button">Hủy</button>
+        </div>
+      </form>
+
+
+    </div>
+  </main>
+  <!-- Footer - Referenced from Shared Components -->
+  <footer class="w-full mt-auto bg-surface-container-highest">
+    <div
+      class="flex flex-col md:flex-row justify-between items-center py-lg px-margin-mobile md:px-margin-desktop w-full max-w-7xl mx-auto">
+      <div class="mb-md md:mb-0">
+        <span class="font-headline-sm text-headline-sm font-bold text-on-surface">GrowthPath</span>
+        <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">© 2024 GrowthPath Financial. Pragmatic
+          Growth for your future.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-lg">
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-opacity"
+          href="#">Privacy Policy</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-opacity"
+          href="#">Terms of Service</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-opacity"
+          href="#">Help Center</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-opacity"
+          href="#">Security</a>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="./js/createTransaction.js"></script>
+
+</body>
+
+</html>

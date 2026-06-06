@@ -1,0 +1,231 @@
+{
+  "users": [
+    {
+      "email": "hieu@gmail.com",
+      "password": "$2a$10$gotX09qsV5erycYPpnzCyegWvKhMNXemtlZOYw6swHnIEtP8zgdQu",
+      "fullName": "le minh hieu",
+      "id": 1
+    },
+    {
+      "email": "huy@gmail.com",
+      "password": "$2a$10$DS1wqJKiyACeZYg2lG1pceX2srpwYczqhPiFSxaeUyKmQTJ0tCLvy",
+      "fullName": "le quang huy",
+      "id": 2
+    },
+    {
+      "email": "minh@gmail.com",
+      "password": "$2a$10$G56/rT0..KMF9mpkiyMBQOeuxnKS1OWkIuxmb/vv.TgBJZ6qr9fqS",
+      "fullName": "le minh",
+      "id": 3
+    },
+    {
+      "email": "van@gmail.com",
+      "password": "$2a$10$vszUvDXOagqHzz7iC5CSDuu.r.CwWnMJCjbpA3zhieQBuDqZ5E1He",
+      "fullName": "le van",
+      "id": 4
+    },
+    {
+      "email": "hugn@gmail.com",
+      "password": "$2a$10$JrBEwToTUFTL3YhCq78HG.GBavdXq38opS/naynszNUYKiPCRuUaS",
+      "fullName": "le hung",
+      "id": 5
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Ăn uống",
+      "type": "expense"
+    },
+    {
+      "id": 2,
+      "name": "Đi lại",
+      "type": "expense"
+    },
+    {
+      "id": 3,
+      "name": "Giải trí",
+      "type": "expense"
+    },
+    {
+      "id": 4,
+      "name": "Lương",
+      "type": "income"
+    },
+    {
+      "id": 5,
+      "name": "Thưởng",
+      "type": "income"
+    },
+    {
+      "type": "expense",
+      "name": "giáo dục",
+      "id": 6
+    },
+    {
+      "type": "expense",
+      "name": "Tiền điện",
+      "id": 7
+    },
+    {
+      "type": "income",
+      "name": "Tiền hoa hồng",
+      "id": 8
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Ăn trưa tại quán",
+      "amount": 50000,
+      "type": "expense",
+      "categoryId": 1,
+      "date": "2026-05-28"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Ăn tối",
+      "amount": 120000,
+      "type": "expense",
+      "categoryId": 1,
+      "date": "2026-05-29"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Đổ xăng",
+      "amount": 100000,
+      "type": "expense",
+      "categoryId": 2,
+      "date": "2026-05-30"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "title": "Xem phim",
+      "amount": 150000,
+      "type": "expense",
+      "categoryId": 3,
+      "date": "2026-06-01"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "title": "Mua game",
+      "amount": 300000,
+      "type": "expense",
+      "categoryId": 3,
+      "date": "2026-06-02"
+    },
+    {
+      "id": 7,
+      "userId": 1,
+      "title": "Mua khóa học React",
+      "amount": 500000,
+      "type": "expense",
+      "categoryId": 6,
+      "date": "2026-06-03"
+    },
+    {
+      "id": 8,
+      "userId": 1,
+      "title": "Mua sách lập trình",
+      "amount": 200000,
+      "type": "expense",
+      "categoryId": 6,
+      "date": "2026-06-04"
+    },
+    {
+      "id": 9,
+      "userId": 1,
+      "title": "Nhận lương tháng 5",
+      "amount": 15000000,
+      "type": "income",
+      "categoryId": 4,
+      "date": "2026-05-25"
+    },
+    {
+      "id": 10,
+      "userId": 1,
+      "title": "Nhận lương tháng 6",
+      "amount": 15000000,
+      "type": "income",
+      "categoryId": 4,
+      "date": "2026-06-25"
+    },
+    {
+      "id": 11,
+      "userId": 1,
+      "title": "Thưởng dự án",
+      "amount": 3000000,
+      "type": "income",
+      "categoryId": 5,
+      "date": "2026-06-10"
+    },
+    {
+      "userId": 1,
+      "title": "Đi net",
+      "amount": 100000,
+      "type": "expense",
+      "categoryId": 3,
+      "date": "2026-06-05",
+      "id": 12
+    },
+    {
+      "userId": 1,
+      "title": "khách boa",
+      "amount": 80000,
+      "type": "income",
+      "categoryId": 5,
+      "date": "2026-06-05",
+      "id": 13
+    },
+    {
+      "userId": 1,
+      "title": "ăn kẹo",
+      "amount": 70000,
+      "type": "expense",
+      "categoryId": 1,
+      "date": "2026-06-05",
+      "id": 14
+    },
+    {
+      "userId": 1,
+      "title": "Uong bia",
+      "amount": 100000,
+      "type": "expense",
+      "categoryId": 1,
+      "date": "2026-06-05",
+      "id": 15
+    },
+    {
+      "userId": 1,
+      "title": "khach cho",
+      "amount": 120000,
+      "type": "expense",
+      "categoryId": 4,
+      "date": "2026-06-05",
+      "id": 16
+    },
+    {
+      "userId": 1,
+      "title": "Sửa ví",
+      "amount": 1000000,
+      "type": "income",
+      "categoryId": null,
+      "date": "2026-06-06",
+      "id": 17
+    },
+    {
+      "userId": 1,
+      "title": "Sửa ví",
+      "amount": 1000000,
+      "type": "income",
+      "categoryId": null,
+      "date": "2026-06-06",
+      "id": 18
+    }
+  ]
+}

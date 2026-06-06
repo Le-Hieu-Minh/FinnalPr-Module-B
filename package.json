@@ -1,0 +1,18 @@
+{
+  "name": "final_project_module_b",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000 -m ./node_modules/json-server-auth",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "json-server-auth": "^2.1.0"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.0"
+  }
+}

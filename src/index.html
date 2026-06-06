@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html class="light" lang="vi" style="">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>GrowthPath - Trang chủ Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap"
+    rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    .font-headline {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .financial-card-shadow {
+      shadow: 0px 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .emerald-gradient {
+      background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #bccbb9;
+      border-radius: 10px;
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#005321",
+            "on-error": "#ffffff",
+            "outline-variant": "#bccbb9",
+            "on-tertiary-fixed": "#002117",
+            "inverse-primary": "#4ae176",
+            "on-secondary-fixed-variant": "#314d3e",
+            "surface-container-highest": "#e1e3e4",
+            "on-primary-fixed": "#002109",
+            "primary-fixed": "#6bff8f",
+            "surface-variant": "#e1e3e4",
+            "inverse-surface": "#2e3132",
+            "background": "#f8f9fa",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#042014",
+            "primary-fixed-dim": "#4ae176",
+            "inverse-on-surface": "#f0f1f2",
+            "secondary-container": "#caead6",
+            "surface-dim": "#d9dadb",
+            "on-secondary": "#ffffff",
+            "tertiary-container": "#7ab8a0",
+            "secondary": "#486554",
+            "on-background": "#191c1d",
+            "primary": "#006e2f",
+            "tertiary": "#2b6954",
+            "tertiary-fixed-dim": "#95d3ba",
+            "outline": "#6d7b6c",
+            "secondary-fixed": "#caead6",
+            "on-secondary-container": "#4e6b5a",
+            "on-surface-variant": "#3d4a3d",
+            "error-container": "#ffdad6",
+            "on-surface": "#191c1d",
+            "surface-tint": "#006e2f",
+            "surface": "#f8f9fa",
+            "on-error-container": "#93000a",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface-bright": "#f8f9fa",
+            "primary-container": "#22c55e",
+            "tertiary-fixed": "#b0f0d6",
+            "surface-container-low": "#f3f4f5",
+            "on-tertiary-fixed-variant": "#0b513d",
+            "secondary-fixed-dim": "#afceba",
+            "error": "#ba1a1a",
+            "surface-container": "#edeeef",
+            "surface-container-high": "#e7e8e9",
+            "on-primary-container": "#004b1e",
+            "on-tertiary-container": "#004937"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-mobile": "16px",
+            "gutter": "16px",
+            "md": "16px",
+            "margin-desktop": "48px",
+            "xl": "32px",
+            "sm": "12px",
+            "xs": "4px",
+            "base": "8px",
+            "lg": "24px"
+          },
+          "fontFamily": {
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-surface text-on-surface">
+  <!-- Header Section -->
+  <header
+    class="bg-surface dark:bg-inverse-surface shadow-sm dark:bg-surface-container-high docked full-width top-0 sticky z-50">
+    <div class="flex justify-between items-center w-full px-margin-desktop max-w-7xl mx-auto h-16">
+      <div class="flex items-center gap-xl">
+        <span
+          class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">GrowthPath</span>
+        <nav class="hidden md:flex items-center gap-lg">
+          <a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-primary transition-colors"
+            href="./index.html">Home</a>
+
+          <a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors"
+            href="./transaction.html">Transactions</a>
+          <a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors py-2"
+            href="./category.html">Categories</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-md">
+        <div class="relative hidden sm:block">
+          <span
+            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+          <input
+            class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-lg text-body-sm focus:ring-2 focus:ring-primary transition-all w-64"
+            placeholder="Tìm kiếm..." type="text">
+        </div>
+        <button id="btnLogout"
+          class="bg-primary text-on-primary px-4 py-2 rounded-lg font-label-md flex items-center gap-2 hover:bg-on-primary-fixed-variant transition-all active:scale-95">
+
+          Đăng xuất
+        </button>
+      </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-margin-desktop py-xl">
+    <!-- Top Section: Hero Balance & Quick Stats -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-lg mb-xl">
+      <!-- 1. Total Balance Card -->
+      <div
+        class="md:col-span-8 emerald-gradient rounded-xl p-lg flex flex-col justify-between shadow-lg text-white relative overflow-hidden group">
+        <!-- Abstract Pattern Background -->
+        <div
+          class="absolute right-0 top-0 opacity-10 pointer-events-none transform translate-x-1/4 -translate-y-1/4 scale-150 transition-transform duration-700 group-hover:scale-125">
+          <span class="material-symbols-outlined text-[300px]"
+            style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+        </div>
+        <div class="relative z-10">
+          <p class="font-label-md text-label-md opacity-80 mb-xs">Tổng Số Dư</p>
+          <h1 id="totalBalance" class="font-display-lg text-display-lg-mobile md:text-display-lg mb-sm">2.450.000.000 ₫
+          </h1>
+          <div class="flex items-center gap-sm mt-md">
+            <span class="bg-white/20 px-3 py-1 rounded-full text-label-sm flex items-center gap-1 backdrop-blur-sm">
+              <span class="material-symbols-outlined text-sm"
+                style="font-variation-settings: 'FILL' 1;">trending_up</span>
+              +12.5% tháng này
+            </span>
+          </div>
+        </div>
+        <div class="flex gap-md mt-xl relative z-10">
+          <button
+            class="bg-white text-primary px-lg py-sm rounded-lg font-label-md flex items-center gap-2 hover:bg-surface-container-low transition-all active:scale-95">
+            <span class="material-symbols-outlined">add_circle</span>
+            Sửa ví
+          </button>
+
+        </div>
+      </div>
+      <!-- 3. Summary Stats -->
+      <div class="md:col-span-4 flex flex-col gap-lg">
+        <div
+          class="bg-surface-container-lowest p-lg rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-surface-container flex items-center gap-lg">
+          <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_downward</span>
+          </div>
+          <div>
+            <p class="font-label-sm text-on-surface-variant">Tổng Thu Nhập</p>
+            <p id="totalIncome" class="font-headline-sm text-headline-sm text-primary">+125.000.000 ₫</p>
+          </div>
+        </div>
+        <div
+          class="bg-surface-container-lowest p-lg rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-surface-container flex items-center gap-lg">
+          <div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center text-error">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_upward</span>
+          </div>
+          <div>
+            <p class="font-label-sm text-on-surface-variant">Tổng Chi Tiêu</p>
+            <p id="totalExpense" class="font-headline-sm text-headline-sm text-error">-48.200.000 ₫</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- 2. My Wallets Section (Bento Style) -->
+    <section class="mb-xl">
+      <div class="flex justify-between items-center mb-md">
+        <h2 class="font-headline-sm text-headline-sm">Ví của tôi</h2>
+
+        <button
+          class="bg-primary text-on-primary px-4 py-2 rounded-lg font-label-md flex items-center gap-2 hover:bg-on-primary-fixed-variant transition-all active:scale-95">
+          <span class="material-symbols-outlined text-body-md">add</span>
+          Tạo ví
+        </button>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg">
+        <!-- Wallet 1 -->
+        <div
+          class="bg-surface-container-lowest p-lg rounded-xl border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-md transition-shadow">
+          <div class="flex justify-between items-start mb-lg">
+            <div class="p-2 bg-secondary-fixed text-primary rounded-lg">
+              <span class="material-symbols-outlined">payments</span>
+            </div>
+            <span class="material-symbols-outlined text-outline-variant cursor-pointer">more_vert</span>
+          </div>
+          <p class="font-label-md text-on-surface-variant">Tiền mặt</p>
+          <p class="font-headline-sm text-headline-sm mt-xs">15.400.000 ₫</p>
+          <div
+            class="mt-lg pt-md border-t border-surface-container text-label-sm text-on-surface-variant flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary"></span> Cập nhật 2 giờ trước
+          </div>
+        </div>
+        <!-- Wallet 2 -->
+        <div
+          class="bg-surface-container-lowest p-lg rounded-xl border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-md transition-shadow">
+          <div class="flex justify-between items-start mb-lg">
+            <div class="p-2 bg-blue-100 text-blue-700 rounded-lg">
+              <span class="material-symbols-outlined">account_balance</span>
+            </div>
+            <span class="material-symbols-outlined text-outline-variant cursor-pointer">more_vert</span>
+          </div>
+          <p class="font-label-md text-on-surface-variant">Vietcombank</p>
+          <p class="font-headline-sm text-headline-sm mt-xs">1.820.500.000 ₫</p>
+          <div
+            class="mt-lg pt-md border-t border-surface-container text-label-sm text-on-surface-variant flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-blue-500"></span> Đang liên kết
+          </div>
+        </div>
+        <!-- Wallet 3 -->
+        <div
+          class="bg-surface-container-lowest p-lg rounded-xl border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] hover:shadow-md transition-shadow">
+          <div class="flex justify-between items-start mb-lg">
+            <div class="p-2 bg-tertiary-fixed text-tertiary rounded-lg">
+              <span class="material-symbols-outlined">savings</span>
+            </div>
+            <span class="material-symbols-outlined text-outline-variant cursor-pointer">more_vert</span>
+          </div>
+          <p class="font-label-md text-on-surface-variant">Tiết kiệm hưu trí</p>
+          <p class="font-headline-sm text-headline-sm mt-xs">614.100.000 ₫</p>
+          <div
+            class="mt-lg pt-md border-t border-surface-container text-label-sm text-on-surface-variant flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-tertiary"></span> Lãi suất 6.5%/năm
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+      <!-- 5. Chart Visualization -->
+      <div
+        class="lg:col-span-7 bg-surface-container-lowest p-lg rounded-xl border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+        <div class="flex justify-between items-center mb-xl">
+          <div>
+            <h2 class="font-headline-sm text-headline-sm">Phân tích thu chi</h2>
+            <p class="font-body-sm text-on-surface-variant">So sánh 6 tháng gần nhất</p>
+          </div>
+          <div class="flex gap-sm">
+            <div class="flex items-center gap-1">
+              <span class="w-3 h-3 rounded-full bg-primary"></span>
+              <span class="text-label-sm text-on-surface-variant">Thu</span>
+            </div>
+            <div class="flex items-center gap-1">
+              <span class="w-3 h-3 rounded-full bg-outline-variant"></span>
+              <span class="text-label-sm text-on-surface-variant">Chi</span>
+            </div>
+          </div>
+        </div>
+        <div id="chartMonthsContainer" class="h-64 flex items-end justify-between gap-md px-2">
+          <!-- Bar Chart Visual (CSS implementation) -->
+          <div class="flex-1 flex flex-col items-center gap-2 group">
+            <div class="w-full flex items-end gap-1 h-full">
+              <div class="flex-1 bg-primary rounded-t-sm" style="height: 60%"></div>
+              <div class="flex-1 bg-outline-variant/30 rounded-t-sm" style="height: 30%"></div>
+            </div>
+            <span class="text-label-sm text-on-surface-variant">T1</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-2 group">
+            <div class="w-full flex items-end gap-1 h-full">
+              <div class="flex-1 bg-primary rounded-t-sm" style="height: 75%"></div>
+              <div class="flex-1 bg-outline-variant/30 rounded-t-sm" style="height: 45%"></div>
+            </div>
+            <span class="text-label-sm text-on-surface-variant">T2</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-2 group">
+            <div class="w-full flex items-end gap-1 h-full">
+              <div class="flex-1 bg-primary rounded-t-sm" style="height: 55%"></div>
+              <div class="flex-1 bg-outline-variant/30 rounded-t-sm" style="height: 40%"></div>
+            </div>
+            <span class="text-label-sm text-on-surface-variant">T3</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-2 group">
+            <div class="w-full flex items-end gap-1 h-full">
+              <div class="flex-1 bg-primary rounded-t-sm" style="height: 90%"></div>
+              <div class="flex-1 bg-outline-variant/30 rounded-t-sm" style="height: 25%"></div>
+            </div>
+            <span class="text-label-sm text-on-surface-variant">T4</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-2 group">
+            <div class="w-full flex items-end gap-1 h-full">
+              <div class="flex-1 bg-primary rounded-t-sm" style="height: 70%"></div>
+              <div class="flex-1 bg-outline-variant/30 rounded-t-sm" style="height: 50%"></div>
+            </div>
+            <span class="text-label-sm text-on-surface-variant">T5</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-2 group">
+            <div class="w-full flex items-end gap-1 h-full relative">
+              <!-- Tooltip placeholder -->
+              <div
+                class="absolute -top-10 left-1/2 -translate-x-1/2 bg-on-surface text-surface px-2 py-1 rounded text-[10px] whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+                Thu: 125M</div>
+              <div class="flex-1 bg-primary rounded-t-sm" style="height: 85%"></div>
+              <div class="flex-1 bg-outline-variant/30 rounded-t-sm" style="height: 35%"></div>
+            </div>
+            <span class="text-label-sm text-on-surface-variant">T6</span>
+          </div>
+        </div>
+      </div>
+      <!-- 4. Recent Transactions -->
+      <div
+        class="lg:col-span-5 bg-surface-container-lowest p-lg rounded-xl border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+        <div class="flex justify-between items-center mb-lg">
+          <h2 class="font-headline-sm text-headline-sm">Giao dịch gần đây</h2>
+          <button class="p-2 hover:bg-surface-container-high rounded-full transition-colors">
+            <span class="material-symbols-outlined text-on-surface-variant">filter_list</span>
+          </button>
+        </div>
+        <div id="recentTransactionsList" class="flex flex-col gap-md">
+
+          <!-- Transaction 1 -->
+          <div class="flex items-center justify-between group cursor-pointer">
+            <div class="flex items-center gap-md">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                <span class="material-symbols-outlined">restaurant</span>
+              </div>
+              <div>
+                <p class="font-body-md font-medium">Ăn tối - Nhà hàng Sen</p>
+                <p class="font-label-sm text-on-surface-variant">12 Th6, 2024 • Ẩm thực</p>
+              </div>
+            </div>
+            <p class="font-body-md font-semibold text-error">-2.450.000 ₫</p>
+          </div>
+          <!-- Transaction 2 -->
+          <div class="flex items-center justify-between group cursor-pointer">
+            <div class="flex items-center gap-md">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                <span class="material-symbols-outlined">payments</span>
+              </div>
+              <div>
+                <p class="font-body-md font-medium">Nhận lương tháng 6</p>
+                <p class="font-label-sm text-on-surface-variant">10 Th6, 2024 • Thu nhập</p>
+              </div>
+            </div>
+            <p class="font-body-md font-semibold text-primary">+85.000.000 ₫</p>
+          </div>
+          <!-- Transaction 3 -->
+          <div class="flex items-center justify-between group cursor-pointer">
+            <div class="flex items-center gap-md">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                <span class="material-symbols-outlined">shopping_cart</span>
+              </div>
+              <div>
+                <p class="font-body-md font-medium">WinMart - Mua sắm</p>
+                <p class="font-label-sm text-on-surface-variant">09 Th6, 2024 • Nhu yếu phẩm</p>
+              </div>
+            </div>
+            <p class="font-body-md font-semibold text-error">-1.120.000 ₫</p>
+          </div>
+          <!-- Transaction 4 -->
+          <div class="flex items-center justify-between group cursor-pointer">
+            <div class="flex items-center gap-md">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                <span class="material-symbols-outlined">electric_bolt</span>
+              </div>
+              <div>
+                <p class="font-body-md font-medium">Tiền điện tháng 5</p>
+                <p class="font-label-sm text-on-surface-variant">05 Th6, 2024 • Tiện ích</p>
+              </div>
+            </div>
+            <p class="font-body-md font-semibold text-error">-3.800.000 ₫</p>
+          </div>
+
+        </div>
+        <button id="showTransaction"
+          class="w-full mt-lg py-sm border border-outline-variant rounded-lg font-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors">
+          Xem tất cả giao dịch
+        </button>
+      </div>
+    </div>
+  </main>
+  <!-- Footer Section -->
+  <footer
+    class="w-full py-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md bg-surface-container-low dark:bg-surface-container-lowest mt-xl">
+    <div class="flex flex-col items-center md:items-start gap-xs">
+      <span class="font-headline-sm text-headline-sm font-bold text-on-surface">GrowthPath</span>
+      <p class="font-label-sm text-label-sm text-secondary dark:text-secondary-fixed-dim opacity-80">© 2024 GrowthPath.
+        All rights reserved.</p>
+    </div>
+    <div class="flex gap-lg">
+      <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100"
+        href="#">Privacy Policy</a>
+      <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100"
+        href="#">Terms of Service</a>
+      <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100"
+        href="#">Support</a>
+      <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100"
+        href="#">Contact</a>
+    </div>
+  </footer>
+  <!-- FAB for quick action -->
+  <button id="addTransaction"
+    class="fixed bottom-margin-mobile right-margin-mobile w-14 h-14 bg-primary-container text-on-primary-container rounded-full shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-transform z-50">
+    <span class="material-symbols-outlined text-3xl">add</span>
+  </button>
+  <script type="module" src="./js/dashboard.js">
+    // // Micro-interaction for balance visibility toggle (simulated)
+    // const balanceTitle = document.querySelector('h1');
+    // let hidden = false;
+    // const originalBalance = balanceTitle.innerText;
+
+    // balanceTitle.addEventListener('click', () => {
+    //   hidden = !hidden;
+    //   balanceTitle.innerText = hidden ? "********* ₫" : originalBalance;
+    //   balanceTitle.classList.toggle('opacity-50');
+    // });
+
+    // // Simple parallax effect on scroll for cards
+    // window.addEventListener('scroll', () => {
+    //   const scrolled = window.pageYOffset;
+    //   const hero = document.querySelector('.emerald-gradient');
+    //   hero.style.backgroundPositionY = -(scrolled * 0.1) + 'px';
+    // });
+  </script>
+
+
+</body>
+
+</html>
